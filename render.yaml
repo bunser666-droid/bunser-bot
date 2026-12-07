@@ -1,0 +1,11 @@
+services:
+    - type: web
+    name: bunser-bot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+            - key: OWNER_NUMBER
+        value: 255778193879
+            - key: PAIRING_NUMBER
+        value: 255778193879
